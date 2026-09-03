@@ -1,5 +1,6 @@
 package com.org.stream.controller;
 
+import com.org.stream.TransactionPractice.TransactionService;
 import com.org.stream.dto.videoDTO;
 import com.org.stream.entity.videoEntity;
 import com.org.stream.service.videoService;
@@ -52,4 +53,14 @@ public class videoController {
 
 
         //Watch History
+    @Autowired
+        TransactionService transactionService;
+
+    @GetMapping("/transaction")
+    public String ShowMesageForTransaction(){
+        return transactionService.TempTransaction();
+    }
+
+
+
 }
