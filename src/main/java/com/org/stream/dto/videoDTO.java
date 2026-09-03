@@ -6,7 +6,10 @@ import lombok.Data;
 public class videoDTO {
 
     private String title;
+
     private String videoDuration;
+
     private Integer likes;
+
     private  String videoULR;
 }
